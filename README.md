@@ -1,6 +1,6 @@
 # LEVIATHAN Wallet Portal
 
-Öffentlicher Browser Vault von **Juri Janovski (Projekt HALVETH)**: Wallets auswählen, unterstützte Netzwerke lesen und Positionen mit Quellen und Abdeckungslücken anzeigen. ETH- und GTC-Aktionen sind direkt in der Vault-Oberfläche integriert. Die Oraichain-Konsole bleibt als Fachbaustein über passende Positionsdetails erreichbar.
+Gib eine öffentliche Adresse ein, um ihre Positionen auf unterstützten Netzwerken anzusehen. Die Ansicht zeigt die Datenquelle und kennzeichnet Lücken. Mit einer verbundenen Wallet kannst du im Portal auch ETH und GTC senden. Die Oraichain-Konsole erreichst du über die Details der jeweiligen Position.
 
 **Direkt nutzen:** [Wallet-Portal im Browser öffnen](https://juri-halveth.github.io/leviathan-wallet-portal/).
 Öffentliche Adressen lassen sich ohne Wallet-Verbindung ansehen; Senden benötigt eine gesonderte Wallet-Freigabe und kann Netzwerkgebühren auslösen.
@@ -9,7 +9,7 @@
 
 ![HALVETH / NETZ – Leviathan: Wallet-Fenster mit getrennten Netzwerkbahnen](HALVETH_NETZ_HERO.svg)
 
-**Person: Juri. Projekt: HALVETH.** [Namenszuordnung](IDENTITY.md).
+[Projektleitung und Namenszuordnung](IDENTITY.md).
 
 ## Was funktioniert
 
